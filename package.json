@@ -1,0 +1,12 @@
+{
+  "name": "ai-agent-benchmark",
+  "version": "1.0.0",
+  "description": "10-dimension AI agent benchmark suite",
+  "main": "benchmark-worker.js",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["ai", "benchmark", "agent", "llm", "mcp"],
+  "author": "Yedan Yagami AI",
+  "license": "MIT"
+}
